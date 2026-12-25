@@ -31,5 +31,5 @@ Desenvolvido com apoio de IA (Claude Code).
 ## Tecnologias
 
 - **Uso no Clube360:** TypeScript, Node.js, Express, Prisma, PostgreSQL, React, Tauri, Git, Linux
-- **Uso em projetos menores:** Java, Python, Flask, SQLite, JavaScript
+- **Uso em projetos menores:** Java, Python, JavaScript
 - **Estudando:** Spring
