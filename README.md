@@ -1,84 +1,35 @@
+# Igor Nogueira Goulart
 
-# Olá, eu sou Igor Nogueira Goulart 👋
+Estudante de Ciência da Computação, com foco em back-end. Desenvolvo o **Clube360**, um sistema de gestão para clubes
+em TypeScript, Node.js e PostgreSQL, e estudo Java e Spring.
 
-🎓 Estudante de Ciência da Computação (4º período)
+[LinkedIn](https://www.linkedin.com/in/igor-nogueira-goulart-779962293/) · [E-mail](mailto:igor.nogueiragoulart@gmail.com)
 
-💻 Desenvolvedor Full Stack com foco em Back-end
+## Projeto principal: [Clube360](https://github.com/Igorgouulart/clube360)
 
-🚀 Atualmente estudando:
-- Java
-- Spring Boot
-- Banco de Dados
-- APIs REST
-- Python
+Sistema de gestão de um clube, feito para rodar na rede local: sócios e dependentes, visitantes, comandas do bar,
+mensalidades, financeiro, relatórios e integração com catraca. Em preparação para implantação. O código é
+privado; o repositório traz telas, arquitetura e trechos.
 
-## Sobre mim
+[![Dashboard do Clube360](https://raw.githubusercontent.com/Igorgouulart/clube360/main/prints/dashboard.png)](https://github.com/Igorgouulart/clube360)
 
-Sou apaixonado por tecnologia e desenvolvimento de software.
+- **API** em Node.js, Express e TypeScript, com Prisma e PostgreSQL, organizada em rotas, controllers e services
+- **Segurança**: JWT, permissões por perfil e por módulo, limite de tentativas de login por conta
+- **Catraca Control iD**: integração em serviço separado, testada com um simulador do aparelho
+- **Aplicativo desktop** em React e Tauri 2
+- **Instalação em Windows** automatizada com PowerShell, incluindo backup diário
+- **885 testes automatizados** (853 na API e 32 na catraca)
 
-Atualmente estou focado em construir uma carreira sólida como desenvolvedor Back-end, estudando Java, Spring Boot, bancos de dados e arquitetura de sistemas.
+Desenvolvido com apoio de IA (Claude Code).
 
-Além do Back-end, participei do desenvolvimento do projeto Clube360, onde trabalhei com tecnologias modernas do ecossistema Front-end como React, Next.js e TypeScript.
+## Outros projetos
 
-Tenho experiência prática com desenvolvimento web, integração de sistemas, versionamento de código e construção de aplicações escaláveis.
+| Projeto | O que é | Tecnologias |
+| --- | --- | --- |
+| [CRUD em Java](https://github.com/Igorgouulart/CRUD-JAVA-) | Cadastro de usuários no terminal, com DAO, validação e exceções próprias | Java |
 
 ## Tecnologias
 
-### Back-end
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### Front-end
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next JS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### Banco de Dados e Ferramentas
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-## Projetos em Destaque
-
-### 🚀 Clube360
-
-Sistema de gestão e controle de acesso para clubes e ambientes privados.
-
-**Tecnologias utilizadas:**
-- React
-- Next.js
-- TypeScript
-- Postgree SQL
-- Controle de acesso e registro de operações
-
-### ⏱️ Sistema de Banco de Horas
-
-Aplicação para controle e cálculo automático de horas trabalhadas.
-
-### ☕ API REST em Java
-
-Projeto focado em boas práticas de desenvolvimento Back-end utilizando Spring Boot.
-
-
-## Contato
-
-📧 Email: igor.nogueiragoulart@gmail.com
-
-💼 LinkedIn:
-[https://linkedin.com/in/igorgouulart](https://www.linkedin.com/in/igor-nogueira-goulart-779962293/)
-
-🐙 GitHub:
-https://github.com/igorgouulart
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Uso no Clube360:** TypeScript, Node.js, Express, Prisma, PostgreSQL, React, Tauri, Git, Linux
+- **Uso em projetos menores:** Java, Python, Flask, SQLite, JavaScript
+- **Estudando:** Spring
